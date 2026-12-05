@@ -93,8 +93,8 @@ modules:
       - /bin
     sources:
       - type: archive
-        url: https://poppler.freedesktop.org/poppler-26.11.0.tar.xz
-        sha256: 41c32680160addf5a8dd7a830e4869c01e9f6bee1abb91e44fabd1ba9d7828fb
+        url: https://poppler.freedesktop.org/poppler-26.12.0.tar.xz
+        sha256: 1c15f3b4ce790e30bc3c4d32d98efb068a4d48701820ea377d257ced083be024
         x-checker-data:
           type: anitya
           project-id: 3686
@@ -160,8 +160,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/qpdf/qpdf
-        tag: v12.4.2
-        commit: 4eba95899886e851cc41d76886483b347612f2a8
+        tag: v12.4.3
+        commit: ef1d5e746fff340928cbc8ee4dffe82074abbbc7
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
